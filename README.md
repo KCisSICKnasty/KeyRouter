@@ -119,3 +119,14 @@ The DLL and PDB are in `build\Release`. Install them with `KeyRouter.ini` into `
 ## Credits
 - The SKSE team, the Address Library and CommonLibSSE-NG authors
 - Thiago Kaique (QTR-Modding) for SKSE Menu Framework
+
+<!-- gpl-notice -->
+## License and copyright
+
+Copyright (C) 2026 tonycubed2
+
+Key Router is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details: `GPL-3.0.txt` in this repository, or https://www.gnu.org/licenses/gpl-3.0.html.
+
+It is built with CommonLibSSE NG, which is licensed under GPL-3.0-or-later WITH the Modding Exception AND the GPL-3.0 Linking Exception (with Corresponding Source), so the plugin is distributed under GPL-3.0. Its complete source code is this repository: https://github.com/Tonycubed2/KeyRouter
